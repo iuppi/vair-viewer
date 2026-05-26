@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="nl-NL">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+
+  <title>Insights · Vair — wat wij schrijven, leren en delen</title>
+  <meta name="description" content="Inzichten en lessen uit onze praktijk. Voor ondernemers met groeiambitie en voor wie nadenkt over hoe een accountant écht meedenkt.">
+  <link rel="canonical" href="https://vair.nl/insights">
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Insights · Vair">
+  <meta property="og:description" content="Inzichten en lessen uit onze praktijk. Voor ondernemers met groeiambitie en voor wie nadenkt over hoe een accountant écht meedenkt.">
+  <meta property="og:url" content="https://vair.nl/insights">
+  <meta property="og:locale" content="nl_NL">
+  <meta property="og:site_name" content="Vair">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Insights · Vair">
+  <meta name="twitter:description" content="Inzichten en lessen uit onze praktijk.">
+
+  <!-- Fonts + CSS -->
+  <link rel="preconnect" href="https://api.fontshare.com">
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=switzer@200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../vair.css">
+
+  <!-- Schema.org: CollectionPage + Blog -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "name": "Insights · Vair",
+        "url": "https://vair.nl/insights",
+        "description": "Inzichten en lessen uit onze praktijk — voor ondernemers met groeiambitie en voor wie nadenkt over hoe een accountant écht meedenkt.",
+        "inLanguage": "nl-NL",
+        "isPartOf": {"@type": "WebSite", "name": "Vair", "url": "https://vair.nl/"},
+        "publisher": {"@type": "Organization", "name": "Vair", "url": "https://vair.nl/"}
+      },
+      {
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "url": "https://vair.nl/insights/wanneer-is-interim-cfo-de-juiste-keuze",
+            "name": "Wanneer is een interim CFO de juiste keuze?"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "url": "https://vair.nl/insights/waarom-compliance-op-de-achtergrond",
+            "name": "Waarom wij compliance op de achtergrond houden"
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://vair.nl/"},
+          {"@type": "ListItem", "position": 2, "name": "Insights"}
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    /* Insights index layout */
+    .insights-list { display: grid; gap: 32px; max-width: 880px; margin-top: 56px; }
+    .insight-card {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 36px;
+      padding: 32px 0;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.15s;
+    }
+    .insight-card:hover { background: var(--sand-light); padding-left: 18px; padding-right: 18px; border-radius: 4px; }
+    .insight-card:last-child { border-bottom: none; }
+    .insight-card .date-block {
+      font-family: 'Switzer';
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--rust);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .insight-card h2 {
+      font-family: 'Switzer';
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.18;
+      color: var(--navy);
+      margin: 0 0 12px;
+    }
+    .insight-card .teaser {
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--slate);
+      margin-bottom: 14px;
+      max-width: 600px;
+    }
+    .insight-card .read {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--navy);
+      letter-spacing: 0.04em;
+    }
+    .insight-card:hover .read { color: var(--rust); }
+
+    .upcoming {
+      background: var(--sand-light);
+      padding: 36px 32px;
+      border-radius: 6px;
+      margin-top: 56px;
+      border: 1px dashed var(--rule-strong);
+    }
+    .upcoming h3 { font-family: 'Switzer'; font-size: 18px; font-weight: 700; color: var(--navy); margin-bottom: 10px; letter-spacing: -0.015em; }
+    .upcoming p { font-size: 15px; color: var(--slate); line-height: 1.6; margin: 0; max-width: 580px; }
+
+    @media (max-width: 720px) {
+      .insight-card { grid-template-columns: 1fr; gap: 12px; padding: 24px 0; }
+      .insight-card h2 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Direct naar de inhoud</a>
+
+<nav class="site" aria-label="Hoofdnavigatie">
+  <div class="inner">
+    <span class="wm"><a href="/" aria-label="Vair · Home">Vair<span class="p">.</span></a></span>
+    <input type="checkbox" id="primary-menu-toggle" class="nav-toggle-state" aria-hidden="true">
+    <label for="primary-menu-toggle" class="menu-toggle" aria-label="Hoofdmenu openen of sluiten">Menu</label>
+      <div class="links" id="primary-menu">
+        <a href="/strategie">Strategie</a>
+        <a href="/achtergrond">Achtergrond</a>
+        <a href="/specialisten">Specialisten</a>
+        <a href="/insights" aria-current="page">Insights</a>
+        <a href="https://belastingadvies-groningen.nl/" class="muted" target="_blank" rel="noopener">Belastingadvies Groningen</a>
+        <a href="/contact" class="cta">Plan kennismaking</a>
+      </div>
+  </div>
+</nav>
+
+<main id="main">
+
+  <section class="s hero-inner">
+    <div class="container">
+      <span class="eyebrow">Insights</span>
+      <h1>Wat wij schrijven, leren en delen.</h1>
+      <p class="sub">Inzichten uit onze praktijk. Voor ondernemers met groeiambitie en voor wie nadenkt over hoe een accountant écht meedenkt. Niet vaak, niet altijd kort, en zonder marketingmiljonairs-jargon.</p>
+    </div>
+  </section>
+
+  <section class="s">
+    <div class="container">
+
+      <div class="insights-list reveal">
+
+        <a class="insight-card" href="/insights/wanneer-is-interim-cfo-de-juiste-keuze">
+          <div>
+            <div class="date-block">
+              <time datetime="2026-05-25">25 mei 2026</time>
+              <div style="margin-top: 8px; color: var(--slate-soft); font-size: 11px; letter-spacing: 0.08em;">6 min</div>
+            </div>
+          </div>
+          <div>
+            <h2>Wanneer is een interim CFO de juiste keuze?</h2>
+            <p class="teaser">Voor veel groeiende MKB-bedrijven zit er een tussenfase tussen "ik doe het zelf" en "ik heb een vaste CFO." Wanneer een interim financieel manager past, en wanneer niet.</p>
+            <span class="read">Lees het artikel →</span>
+          </div>
+        </a>
+
+        <a class="insight-card" href="/insights/waarom-compliance-op-de-achtergrond">
+          <div>
+            <div class="date-block">
+              <time datetime="2026-05-25">25 mei 2026</time>
+              <div style="margin-top: 8px; color: var(--slate-soft); font-size: 11px; letter-spacing: 0.08em;">6 min</div>
+            </div>
+          </div>
+          <div>
+            <h2>Waarom wij compliance op de achtergrond houden.</h2>
+            <p class="teaser">Compliance is bij Vair substraat, geen product. Wat dat in de praktijk betekent voor onze prijsstelling, voor onze tijd, en voor het advieswerk dat groeiondernemers van hun accountant verwachten.</p>
+            <span class="read">Lees het artikel →</span>
+          </div>
+        </a>
+
+      </div>
+
+      <div class="upcoming">
+        <h3>Wat komt er nog?</h3>
+        <p>We publiceren één tot twee keer per maand. Over onderwerpen die we in de praktijk tegenkomen en waar we een mening over hebben. Onderwerpen die al op de plank liggen: wanneer een interim CFO de juiste keuze is, hoe je een holdingstructuur opbouwt met je opvolging in gedachten, en waarom Belastingadvies Groningen onder zijn eigen naam blijft werken. Geen RSS, geen e-mailcampagnes, kom langs als je nieuwsgierig bent.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="s dark compact">
+    <div class="container narrow">
+      <span class="eyebrow">Liever direct praten?</span>
+      <h2 class="h-section">Een gesprek beats een artikel.</h2>
+      <p class="lede">Insights zijn handig om te zien hoe wij denken. Maar wat je écht wilt weten, of we bij jouw bedrijf passen. Vraagt om een gesprek. Vrijblijvend, één uur, geen verkoopgesprek.</p>
+      <p class="mt-32">
+        <a class="btn" href="/contact">Plan een kennismaking <span class="arr">→</span></a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="inner">
+    <div class="brand"><span class="wm">Vair<span class="p">.</span></span><p>Accountants voor ondernemers met groeiambitie. Compliance regelen we strak; ons werk begint waar de cijfers ophouden.</p></div><div><h4>Site</h4><ul><li><a href="/strategie">Strategie</a></li><li><a href="/achtergrond">Achtergrond</a></li><li><a href="/specialisten">Specialisten</a></li><li><a href="/insights">Insights</a></li><li><a href="/contact">Contact</a></li></ul></div><div><h4>Voor wie / wat we doen</h4><ul><li><a href="/accountant-groningen">Accountant Groningen</a></li><li><a href="/accountant-voor-groeiende-ondernemers">Voor groeiende ondernemers</a></li><li><a href="/overname-en-opvolging">Overname en opvolging</a></li><li><a href="https://belastingadvies-groningen.nl/" target="_blank" rel="noopener">Belastingadvies Groningen ↗</a></li></ul></div></div><div class="legal"><span>© 2026 Vair Accountants · Groningen</span><span class="placeholder-marker">[KvK · BTW · adres — verificatie nodig vóór live deployment]</span></div></footer><script src="../reveal.js"></script>
+</body></html>
